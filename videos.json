@@ -1,17 +1,77 @@
 {
  "channel": "Die rote Flamme",
  "channel_id": "UCg0hA3QqdfJz0Qh3Vg37wJg",
- "generated_at": "2026-12-16T21:13:48Z",
- "count_total": 180,
- "count_videos": 151,
- "count_shorts": 29,
+ "generated_at": "2026-12-17T21:14:12Z",
+ "count_total": 185,
+ "count_videos": 155,
+ "count_shorts": 30,
  "videos": [
+  {
+   "id": "5KuiacprXts",
+   "title": "Vater-Mörder?! | Witcher 3",
+   "date": "2026-12-17",
+   "duration_sec": 23,
+   "views": 65,
+   "type": "short",
+   "series": "The Witcher 3",
+   "episode": null,
+   "url": "https://www.youtube.com/shorts/5KuiacprXts",
+   "thumbnail": "https://i.ytimg.com/vi/5KuiacprXts/hqdefault.jpg"
+  },
+  {
+   "id": "BI2IvjV9tf4",
+   "title": "Unser letzter Blutmond...Fürs erste...| 7 Days to Die #40",
+   "date": "2026-12-17",
+   "duration_sec": 2187,
+   "views": 1,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 40,
+   "url": "https://www.youtube.com/watch?v=BI2IvjV9tf4",
+   "thumbnail": "https://i.ytimg.com/vi/BI2IvjV9tf4/hqdefault.jpg"
+  },
+  {
+   "id": "dDe5hFMSs6s",
+   "title": "Prügelei um den Titel...| The Witcher 3 #15",
+   "date": "2026-12-17",
+   "duration_sec": 1778,
+   "views": 0,
+   "type": "video",
+   "series": "The Witcher 3",
+   "episode": 15,
+   "url": "https://www.youtube.com/watch?v=dDe5hFMSs6s",
+   "thumbnail": "https://i.ytimg.com/vi/dDe5hFMSs6s/hqdefault.jpg"
+  },
+  {
+   "id": "vW7cPCH6szY",
+   "title": "Dumme Entscheidungen sind dumm... │Runescape Dragonwilds #04",
+   "date": "2026-12-17",
+   "duration_sec": 1827,
+   "views": 1,
+   "type": "video",
+   "series": "Sonstiges",
+   "episode": null,
+   "url": "https://www.youtube.com/watch?v=vW7cPCH6szY",
+   "thumbnail": "https://i.ytimg.com/vi/vW7cPCH6szY/hqdefault.jpg"
+  },
+  {
+   "id": "Djmqbf-X198",
+   "title": "Die Geister die keiner rief...| Final Fantasy 7 Remake #06",
+   "date": "2026-12-17",
+   "duration_sec": 3587,
+   "views": 1,
+   "type": "video",
+   "series": "Final Fantasy 7 Remake",
+   "episode": 6,
+   "url": "https://www.youtube.com/watch?v=Djmqbf-X198",
+   "thumbnail": "https://i.ytimg.com/vi/Djmqbf-X198/hqdefault.jpg"
+  },
   {
    "id": "FVhwXVEnXvY",
    "title": "„Dann geh zum Arzt“ | FF7 Remake",
    "date": "2026-12-16",
    "duration_sec": 32,
-   "views": 92,
+   "views": 189,
    "type": "short",
    "series": "Final Fantasy 7 Remake",
    "episode": null,
@@ -19,11 +79,23 @@
    "thumbnail": "https://i.ytimg.com/vi/FVhwXVEnXvY/hqdefault.jpg"
   },
   {
+   "id": "XMDLijfGFd4",
+   "title": "Spuckender Drache spuckt grünes Zeug... │Runescape Dragonwilds #03",
+   "date": "2026-12-16",
+   "duration_sec": 1587,
+   "views": 0,
+   "type": "video",
+   "series": "Sonstiges",
+   "episode": null,
+   "url": "https://www.youtube.com/watch?v=XMDLijfGFd4",
+   "thumbnail": "https://i.ytimg.com/vi/XMDLijfGFd4/hqdefault.jpg"
+  },
+  {
    "id": "oat8ZjRJbnI",
    "title": "Sie ist geflohen...| The Witcher 3 #14",
    "date": "2026-12-16",
    "duration_sec": 1703,
-   "views": 1,
+   "views": 0,
    "type": "video",
    "series": "The Witcher 3",
    "episode": 14,
@@ -59,7 +131,7 @@
    "title": "Drache spuckt grün! | Dragonwilds",
    "date": "2026-12-16",
    "duration_sec": 38,
-   "views": 19,
+   "views": 82,
    "type": "short",
    "series": "Dragonwilds",
    "episode": null,
@@ -71,7 +143,7 @@
    "title": "Best of: 4 Serien, 4 Pannen",
    "date": "2026-12-16",
    "duration_sec": 48,
-   "views": 1,
+   "views": 3,
    "type": "short",
    "series": "Sonstiges",
    "episode": null,
@@ -95,7 +167,7 @@
    "title": "Mein Fahrrad ist kaputt | 7 Days to Die",
    "date": "2026-12-15",
    "duration_sec": 31,
-   "views": 311,
+   "views": 318,
    "type": "short",
    "series": "7 Days to Die",
    "episode": null,
@@ -139,11 +211,23 @@
    "thumbnail": "https://i.ytimg.com/vi/uHtBMqURuoE/hqdefault.jpg"
   },
   {
+   "id": "-jFvv7H6H0o",
+   "title": "Blutmond und schon wieder Biker | 7 Days to Die Best-of Teil 2",
+   "date": "2026-12-15",
+   "duration_sec": 600,
+   "views": 0,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": null,
+   "url": "https://www.youtube.com/watch?v=-jFvv7H6H0o",
+   "thumbnail": "https://i.ytimg.com/vi/-jFvv7H6H0o/hqdefault.jpg"
+  },
+  {
    "id": "aZRGjmnwX3Q",
    "title": "Best of: 4 Serien, 4 Pannen",
    "date": "2026-12-15",
    "duration_sec": 48,
-   "views": 26,
+   "views": 27,
    "type": "short",
    "series": "Sonstiges",
    "episode": null,
@@ -203,12 +287,24 @@
    "title": "Halber Herzinfarkt | 7 Days to Die",
    "date": "2026-12-14",
    "duration_sec": 45,
-   "views": 200,
+   "views": 202,
    "type": "short",
    "series": "7 Days to Die",
    "episode": null,
    "url": "https://www.youtube.com/shorts/SkmzNkdRsuA",
    "thumbnail": "https://i.ytimg.com/vi/SkmzNkdRsuA/hqdefault.jpg"
+  },
+  {
+   "id": "XiIn1BLrFbk",
+   "title": "Greif tot, Scheune brennt auch | The Witcher 3 Best-of Teil 1",
+   "date": "2026-12-14",
+   "duration_sec": 451,
+   "views": 1,
+   "type": "video",
+   "series": "The Witcher 3",
+   "episode": null,
+   "url": "https://www.youtube.com/watch?v=XiIn1BLrFbk",
+   "thumbnail": "https://i.ytimg.com/vi/XiIn1BLrFbk/hqdefault.jpg"
   },
   {
    "id": "eUQpODCZuhM",
@@ -227,7 +323,7 @@
    "title": "Die Leute nennen mich Lutscher | FF7",
    "date": "2026-12-14",
    "duration_sec": 45,
-   "views": 152,
+   "views": 153,
    "type": "short",
    "series": "Final Fantasy 7 Remake",
    "episode": null,
@@ -275,7 +371,7 @@
    "title": "Keine Munition, Meute kommt | 7DTD",
    "date": "2026-12-13",
    "duration_sec": 45,
-   "views": 271,
+   "views": 274,
    "type": "short",
    "series": "7 Days to Die",
    "episode": null,
@@ -287,7 +383,7 @@
    "title": "Gleich in den Sturm gelaufen | ICARUS",
    "date": "2026-12-13",
    "duration_sec": 30,
-   "views": 1023,
+   "views": 1025,
    "type": "short",
    "series": "ICARUS",
    "episode": null,
@@ -371,7 +467,7 @@
    "title": "Schafe gesucht, keine da | Palworld",
    "date": "2026-12-12",
    "duration_sec": 26,
-   "views": 920,
+   "views": 919,
    "type": "short",
    "series": "Palworld",
    "episode": null,
@@ -401,6 +497,18 @@
    "episode": null,
    "url": "https://www.youtube.com/shorts/QtRH_SmEp6w",
    "thumbnail": "https://i.ytimg.com/vi/QtRH_SmEp6w/hqdefault.jpg"
+  },
+  {
+   "id": "TPuARaVnlEQ",
+   "title": "Die rote Flamme | Kanaltrailer",
+   "date": "2026-12-12",
+   "duration_sec": 51,
+   "views": 8,
+   "type": "video",
+   "series": "Kanaltrailer",
+   "episode": null,
+   "url": "https://www.youtube.com/watch?v=TPuARaVnlEQ",
+   "thumbnail": "https://i.ytimg.com/vi/TPuARaVnlEQ/hqdefault.jpg"
   },
   {
    "id": "naRTPsXH7p4",
@@ -487,6 +595,18 @@
    "thumbnail": "https://i.ytimg.com/vi/1xTvmIUqiqU/hqdefault.jpg"
   },
   {
+   "id": "CDLHSo2hcus",
+   "title": "Geralt vs. Hanna...| The Witcher 3 #11",
+   "date": "2026-12-11",
+   "duration_sec": 2187,
+   "views": 1,
+   "type": "video",
+   "series": "The Witcher 3",
+   "episode": 11,
+   "url": "https://www.youtube.com/watch?v=CDLHSo2hcus",
+   "thumbnail": "https://i.ytimg.com/vi/CDLHSo2hcus/hqdefault.jpg"
+  },
+  {
    "id": "4BZvU5WWKbA",
    "title": "Du bist doch tot?! | FF7 #shorts",
    "date": "2026-12-11",
@@ -497,6 +617,42 @@
    "episode": null,
    "url": "https://www.youtube.com/shorts/4BZvU5WWKbA",
    "thumbnail": "https://i.ytimg.com/vi/4BZvU5WWKbA/hqdefault.jpg"
+  },
+  {
+   "id": "ztb0JcVGMks",
+   "title": "Der Alleskönner und die Rattenjagd... | Final Fantasy 7 Remake #03",
+   "date": "2026-12-11",
+   "duration_sec": 3528,
+   "views": 2,
+   "type": "video",
+   "series": "Final Fantasy 7 Remake",
+   "episode": 3,
+   "url": "https://www.youtube.com/watch?v=ztb0JcVGMks",
+   "thumbnail": "https://i.ytimg.com/vi/ztb0JcVGMks/hqdefault.jpg"
+  },
+  {
+   "id": "ED2OmY9-7eI",
+   "title": "Auf nach Kyneshain zum Drachenschrein... | Skyrim #005",
+   "date": "2026-12-11",
+   "duration_sec": 2187,
+   "views": 0,
+   "type": "video",
+   "series": "Skyrim",
+   "episode": 5,
+   "url": "https://www.youtube.com/watch?v=ED2OmY9-7eI",
+   "thumbnail": "https://i.ytimg.com/vi/ED2OmY9-7eI/hqdefault.jpg"
+  },
+  {
+   "id": "P-q3o_CFpGM",
+   "title": "4 x 4 = BRUUUMMMM! | 7 Days to Die #37",
+   "date": "2026-12-11",
+   "duration_sec": 2556,
+   "views": 1,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 37,
+   "url": "https://www.youtube.com/watch?v=P-q3o_CFpGM",
+   "thumbnail": "https://i.ytimg.com/vi/P-q3o_CFpGM/hqdefault.jpg"
   },
   {
    "id": "20M1p1UFJ_0",
@@ -575,7 +731,7 @@
    "title": "Ich brenne und merke es nicht | Skyrim #shorts",
    "date": "2026-12-10",
    "duration_sec": 41,
-   "views": 782,
+   "views": 783,
    "type": "short",
    "series": "Skyrim",
    "episode": null,
@@ -667,6 +823,18 @@
    "thumbnail": "https://i.ytimg.com/vi/KGoJxxvbg_0/hqdefault.jpg"
   },
   {
+   "id": "oK0AZsi8vnk",
+   "title": "Wir werden zum Grabräuber | Skyrim #002",
+   "date": "2026-12-08",
+   "duration_sec": 2825,
+   "views": 4,
+   "type": "video",
+   "series": "Skyrim",
+   "episode": 2,
+   "url": "https://www.youtube.com/watch?v=oK0AZsi8vnk",
+   "thumbnail": "https://i.ytimg.com/vi/oK0AZsi8vnk/hqdefault.jpg"
+  },
+  {
    "id": "_NvXy2fQLUE",
    "title": "Wir haben am ENDE immer eine Wahl… | Spider-Man Remastered #023",
    "date": "2026-12-08",
@@ -727,6 +895,30 @@
    "thumbnail": "https://i.ytimg.com/vi/iPiUSN28R08/hqdefault.jpg"
   },
   {
+   "id": "lmjPEv4XEwE",
+   "title": "Das Drachenblut naht… | Skyrim #001",
+   "date": "2026-12-07",
+   "duration_sec": 2366,
+   "views": 6,
+   "type": "video",
+   "series": "Skyrim",
+   "episode": 1,
+   "url": "https://www.youtube.com/watch?v=lmjPEv4XEwE",
+   "thumbnail": "https://i.ytimg.com/vi/lmjPEv4XEwE/hqdefault.jpg"
+  },
+  {
+   "id": "NzCTn4BS5yY",
+   "title": "Wo zum Henker ist der Endloot? | 7 Days to Die #32",
+   "date": "2026-12-06",
+   "duration_sec": 1976,
+   "views": 0,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 32,
+   "url": "https://www.youtube.com/watch?v=NzCTn4BS5yY",
+   "thumbnail": "https://i.ytimg.com/vi/NzCTn4BS5yY/hqdefault.jpg"
+  },
+  {
    "id": "5D9SMwqNerU",
    "title": "Eklige Spinnen sind eklig… | Enshrouded #018",
    "date": "2026-12-06",
@@ -775,6 +967,18 @@
    "thumbnail": "https://i.ytimg.com/vi/jF8TbwRpWyk/hqdefault.jpg"
   },
   {
+   "id": "5qiYNUVSFk8",
+   "title": "War doch gar nicht sooo schwer | 7 Days to Die #31",
+   "date": "2026-12-05",
+   "duration_sec": 2067,
+   "views": 1,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 31,
+   "url": "https://www.youtube.com/watch?v=5qiYNUVSFk8",
+   "thumbnail": "https://i.ytimg.com/vi/5qiYNUVSFk8/hqdefault.jpg"
+  },
+  {
    "id": "qwSqTqOlp6o",
    "title": "Ein wahrer Freund ist immer da… | Spider-Man Remastered #020",
    "date": "2026-12-05",
@@ -785,6 +989,30 @@
    "episode": 20,
    "url": "https://www.youtube.com/watch?v=qwSqTqOlp6o",
    "thumbnail": "https://i.ytimg.com/vi/qwSqTqOlp6o/hqdefault.jpg"
+  },
+  {
+   "id": "1MMvgzpDZ9o",
+   "title": "Der Abstieg ins Refugium… | Enshrouded #017",
+   "date": "2026-12-05",
+   "duration_sec": 2028,
+   "views": 1,
+   "type": "video",
+   "series": "Enshrouded",
+   "episode": 17,
+   "url": "https://www.youtube.com/watch?v=1MMvgzpDZ9o",
+   "thumbnail": "https://i.ytimg.com/vi/1MMvgzpDZ9o/hqdefault.jpg"
+  },
+  {
+   "id": "35tfpFekU-k",
+   "title": "Wir sind zu dumm zum Hasen jagen… | ICARUS #023",
+   "date": "2026-12-04",
+   "duration_sec": 1936,
+   "views": 1,
+   "type": "video",
+   "series": "ICARUS",
+   "episode": 23,
+   "url": "https://www.youtube.com/watch?v=35tfpFekU-k",
+   "thumbnail": "https://i.ytimg.com/vi/35tfpFekU-k/hqdefault.jpg"
   },
   {
    "id": "xL9UUQvsEeo",
@@ -847,6 +1075,18 @@
    "thumbnail": "https://i.ytimg.com/vi/jJcd-t7nYBM/hqdefault.jpg"
   },
   {
+   "id": "2ySmmDMaspE",
+   "title": "Groß, böse UND Haarig… | Enshrouded #015",
+   "date": "2026-12-03",
+   "duration_sec": 1863,
+   "views": 0,
+   "type": "video",
+   "series": "Enshrouded",
+   "episode": 15,
+   "url": "https://www.youtube.com/watch?v=2ySmmDMaspE",
+   "thumbnail": "https://i.ytimg.com/vi/2ySmmDMaspE/hqdefault.jpg"
+  },
+  {
    "id": "XCnCdF9tKp0",
    "title": "Bekloppte Söldner mit Jetpacks… | Spider-Man Remastered #018",
    "date": "2026-12-03",
@@ -875,7 +1115,7 @@
    "title": "Leuchtende Schlösser knacken… | Enshrouded #014",
    "date": "2026-12-02",
    "duration_sec": 1879,
-   "views": 3,
+   "views": 4,
    "type": "video",
    "series": "Enshrouded",
    "episode": 14,
@@ -905,6 +1145,30 @@
    "episode": 13,
    "url": "https://www.youtube.com/watch?v=F_ML2ckRbRY",
    "thumbnail": "https://i.ytimg.com/vi/F_ML2ckRbRY/hqdefault.jpg"
+  },
+  {
+   "id": "mS7XUVOjhj0",
+   "title": "Wir brauchen Carsten STAHL… | 7 Days to Die #27",
+   "date": "2026-12-01",
+   "duration_sec": 2562,
+   "views": 1,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 27,
+   "url": "https://www.youtube.com/watch?v=mS7XUVOjhj0",
+   "thumbnail": "https://i.ytimg.com/vi/mS7XUVOjhj0/hqdefault.jpg"
+  },
+  {
+   "id": "vAOylItBMGQ",
+   "title": "Die Spucker im Bunker… | 7 Days to Die #26",
+   "date": "2026-11-30",
+   "duration_sec": 2227,
+   "views": 4,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 26,
+   "url": "https://www.youtube.com/watch?v=vAOylItBMGQ",
+   "thumbnail": "https://i.ytimg.com/vi/vAOylItBMGQ/hqdefault.jpg"
   },
   {
    "id": "dc8RYpOVsf0",
@@ -959,7 +1223,7 @@
    "title": "Wir bauen uns einen neuen Ofen… | ICARUS #018",
    "date": "2026-10-30",
    "duration_sec": 1964,
-   "views": 9,
+   "views": 10,
    "type": "video",
    "series": "ICARUS",
    "episode": 18,
@@ -1063,6 +1327,18 @@
    "thumbnail": "https://i.ytimg.com/vi/zFvN9IverzE/hqdefault.jpg"
   },
   {
+   "id": "W9KVKDnuJhk",
+   "title": "Wir bauen den Ziegenstall um… | Enshrouded #010",
+   "date": "2026-10-28",
+   "duration_sec": 2915,
+   "views": 11,
+   "type": "video",
+   "series": "Enshrouded",
+   "episode": 10,
+   "url": "https://www.youtube.com/watch?v=W9KVKDnuJhk",
+   "thumbnail": "https://i.ytimg.com/vi/W9KVKDnuJhk/hqdefault.jpg"
+  },
+  {
    "id": "NC_CvqA28LU",
    "title": "Und es macht RATATATATA! | 7 Days to Die #23",
    "date": "2026-10-28",
@@ -1085,6 +1361,18 @@
    "episode": 13,
    "url": "https://www.youtube.com/watch?v=bUoptDplr9k",
    "thumbnail": "https://i.ytimg.com/vi/bUoptDplr9k/hqdefault.jpg"
+  },
+  {
+   "id": "ejkH1WiGVkE",
+   "title": "Wir mutieren zum Ziegenhirten… | Enshrouded #009",
+   "date": "2026-10-27",
+   "duration_sec": 2883,
+   "views": 4,
+   "type": "video",
+   "series": "Enshrouded",
+   "episode": 9,
+   "url": "https://www.youtube.com/watch?v=ejkH1WiGVkE",
+   "thumbnail": "https://i.ytimg.com/vi/ejkH1WiGVkE/hqdefault.jpg"
   },
   {
    "id": "YxA9NbZbXNU",
@@ -1111,6 +1399,18 @@
    "thumbnail": "https://i.ytimg.com/vi/x7Efb-a-E5E/hqdefault.jpg"
   },
   {
+   "id": "N5QgO55_aR4",
+   "title": "Der Tag danach… | 7 Days to Die #22",
+   "date": "2026-10-27",
+   "duration_sec": 2047,
+   "views": 1,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 22,
+   "url": "https://www.youtube.com/watch?v=N5QgO55_aR4",
+   "thumbnail": "https://i.ytimg.com/vi/N5QgO55_aR4/hqdefault.jpg"
+  },
+  {
    "id": "IXKNd4iMa8U",
    "title": "Wo geht´s denn hier zum Grab? | Enshrouded #008",
    "date": "2026-10-26",
@@ -1121,6 +1421,18 @@
    "episode": 8,
    "url": "https://www.youtube.com/watch?v=IXKNd4iMa8U",
    "thumbnail": "https://i.ytimg.com/vi/IXKNd4iMa8U/hqdefault.jpg"
+  },
+  {
+   "id": "AKMelPlh_zQ",
+   "title": "Wir steigen uns selbst aufs Dach, macht ja sonst keiner! | ICARUS #014",
+   "date": "2026-10-26",
+   "duration_sec": 1917,
+   "views": 0,
+   "type": "video",
+   "series": "ICARUS",
+   "episode": 14,
+   "url": "https://www.youtube.com/watch?v=AKMelPlh_zQ",
+   "thumbnail": "https://i.ytimg.com/vi/AKMelPlh_zQ/hqdefault.jpg"
   },
   {
    "id": "grgbJ2AB4mc",
@@ -1195,6 +1507,18 @@
    "thumbnail": "https://i.ytimg.com/vi/8K0i-tCmU60/hqdefault.jpg"
   },
   {
+   "id": "vWfM2P-Tr84",
+   "title": "Im Dunkeln is gut mit Zombies bowlen… | 7 Days to Die #19",
+   "date": "2026-10-24",
+   "duration_sec": 2467,
+   "views": 3,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 19,
+   "url": "https://www.youtube.com/watch?v=vWfM2P-Tr84",
+   "thumbnail": "https://i.ytimg.com/vi/vWfM2P-Tr84/hqdefault.jpg"
+  },
+  {
    "id": "TaXabdAQUAo",
    "title": "Es ist nicht alles Silver was glänzt… | Spider-Man Remastered #009",
    "date": "2026-10-24",
@@ -1217,6 +1541,18 @@
    "episode": 12,
    "url": "https://www.youtube.com/watch?v=ZHbbnXzdcgM",
    "thumbnail": "https://i.ytimg.com/vi/ZHbbnXzdcgM/hqdefault.jpg"
+  },
+  {
+   "id": "bd4vA_8LoXA",
+   "title": "Wir werden von Babys attackiert… | ICARUS #011",
+   "date": "2026-10-23",
+   "duration_sec": 2336,
+   "views": 2,
+   "type": "video",
+   "series": "ICARUS",
+   "episode": 11,
+   "url": "https://www.youtube.com/watch?v=bd4vA_8LoXA",
+   "thumbnail": "https://i.ytimg.com/vi/bd4vA_8LoXA/hqdefault.jpg"
   },
   {
    "id": "WiCMX2UK1Fo",
@@ -1267,6 +1603,30 @@
    "thumbnail": "https://i.ytimg.com/vi/Ps2eajd8eKA/hqdefault.jpg"
   },
   {
+   "id": "NTNc5b5T8X8",
+   "title": "Upgrades + Wassertrog für Schnutzipuh… | ICARUS #010",
+   "date": "2026-10-22",
+   "duration_sec": 1991,
+   "views": 0,
+   "type": "video",
+   "series": "ICARUS",
+   "episode": 10,
+   "url": "https://www.youtube.com/watch?v=NTNc5b5T8X8",
+   "thumbnail": "https://i.ytimg.com/vi/NTNc5b5T8X8/hqdefault.jpg"
+  },
+  {
+   "id": "coopfGASaUY",
+   "title": "Gemeinsame Sache mit dem Feind… | Spider-Man Remastered #007",
+   "date": "2026-10-22",
+   "duration_sec": 1850,
+   "views": 1,
+   "type": "video",
+   "series": "Spider-Man Remastered",
+   "episode": 7,
+   "url": "https://www.youtube.com/watch?v=coopfGASaUY",
+   "thumbnail": "https://i.ytimg.com/vi/coopfGASaUY/hqdefault.jpg"
+  },
+  {
    "id": "HlNIMIjX4Sg",
    "title": "Die Flamme soll Funken sammeln… | Enshrouded #004",
    "date": "2026-10-22",
@@ -1279,6 +1639,18 @@
    "thumbnail": "https://i.ytimg.com/vi/HlNIMIjX4Sg/hqdefault.jpg"
   },
   {
+   "id": "XbYcleTlwNc",
+   "title": "Wir werden zum Stinkerocker… | 7 Days to Die #16",
+   "date": "2026-10-21",
+   "duration_sec": 2002,
+   "views": 0,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 16,
+   "url": "https://www.youtube.com/watch?v=XbYcleTlwNc",
+   "thumbnail": "https://i.ytimg.com/vi/XbYcleTlwNc/hqdefault.jpg"
+  },
+  {
    "id": "dmGHkrBFixM",
    "title": "Wir holen uns nen Wildschweinbraten… | ICARUS #009",
    "date": "2026-10-21",
@@ -1289,6 +1661,30 @@
    "episode": 9,
    "url": "https://www.youtube.com/watch?v=dmGHkrBFixM",
    "thumbnail": "https://i.ytimg.com/vi/dmGHkrBFixM/hqdefault.jpg"
+  },
+  {
+   "id": "vXHg7C8R9WM",
+   "title": "Unser erster Bosskampf… | Enshrouded #003",
+   "date": "2026-10-21",
+   "duration_sec": 2191,
+   "views": 0,
+   "type": "video",
+   "series": "Enshrouded",
+   "episode": 3,
+   "url": "https://www.youtube.com/watch?v=vXHg7C8R9WM",
+   "thumbnail": "https://i.ytimg.com/vi/vXHg7C8R9WM/hqdefault.jpg"
+  },
+  {
+   "id": "EP5Udi2PkUI",
+   "title": "Night-Monkey ist zurück! | Spider-Man Remastered #006",
+   "date": "2026-10-21",
+   "duration_sec": 1825,
+   "views": 0,
+   "type": "video",
+   "series": "Spider-Man Remastered",
+   "episode": 6,
+   "url": "https://www.youtube.com/watch?v=EP5Udi2PkUI",
+   "thumbnail": "https://i.ytimg.com/vi/EP5Udi2PkUI/hqdefault.jpg"
   },
   {
    "id": "gf1pjdkC9kI",
@@ -1337,6 +1733,18 @@
    "episode": 8,
    "url": "https://www.youtube.com/watch?v=PN2XHz63LZc",
    "thumbnail": "https://i.ytimg.com/vi/PN2XHz63LZc/hqdefault.jpg"
+  },
+  {
+   "id": "KNUfTX-23MA",
+   "title": "Der grüne Kobold nimmt uns das Spielzeug weg… | Spider-Man Remastered #005",
+   "date": "2026-10-20",
+   "duration_sec": 1923,
+   "views": 1,
+   "type": "video",
+   "series": "Spider-Man Remastered",
+   "episode": 5,
+   "url": "https://www.youtube.com/watch?v=KNUfTX-23MA",
+   "thumbnail": "https://i.ytimg.com/vi/KNUfTX-23MA/hqdefault.jpg"
   },
   {
    "id": "yRTO5FSMbL8",
@@ -1555,6 +1963,30 @@
    "thumbnail": "https://i.ytimg.com/vi/XhqmzppVawc/hqdefault.jpg"
   },
   {
+   "id": "7ip9x-V1FGY",
+   "title": "Kleiner Soft\"Reset\" am Abend...Lieben wir | 7 Days to Die #08",
+   "date": "2026-10-12",
+   "duration_sec": 2208,
+   "views": 12,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 8,
+   "url": "https://www.youtube.com/watch?v=7ip9x-V1FGY",
+   "thumbnail": "https://i.ytimg.com/vi/7ip9x-V1FGY/hqdefault.jpg"
+  },
+  {
+   "id": "0C9POACE2xE",
+   "title": "Wir sollten das Fahrrad reparieren | 7 Days to Die #07",
+   "date": "2026-09-10",
+   "duration_sec": 1866,
+   "views": 7,
+   "type": "video",
+   "series": "7 Days to Die",
+   "episode": 7,
+   "url": "https://www.youtube.com/watch?v=0C9POACE2xE",
+   "thumbnail": "https://i.ytimg.com/vi/0C9POACE2xE/hqdefault.jpg"
+  },
+  {
    "id": "qH6R1hjb3RU",
    "title": "Wir gehen Rookies verkloppen | Palworld #07",
    "date": "2026-09-10",
@@ -1625,6 +2057,18 @@
    "episode": 5,
    "url": "https://www.youtube.com/watch?v=H_Y5FUyGVRg",
    "thumbnail": "https://i.ytimg.com/vi/H_Y5FUyGVRg/hqdefault.jpg"
+  },
+  {
+   "id": "RM7cATgTXRw",
+   "title": "Geralt und der rote Baron | The Witcher 3 #05",
+   "date": "2026-09-08",
+   "duration_sec": 2292,
+   "views": 3,
+   "type": "video",
+   "series": "The Witcher 3",
+   "episode": 5,
+   "url": "https://www.youtube.com/watch?v=RM7cATgTXRw",
+   "thumbnail": "https://i.ytimg.com/vi/RM7cATgTXRw/hqdefault.jpg"
   },
   {
    "id": "VWBOtffYd7E",
@@ -1771,186 +2215,6 @@
    "thumbnail": "https://i.ytimg.com/vi/wXvdY5aiyZU/hqdefault.jpg"
   },
   {
-   "id": "NzCTn4BS5yY",
-   "title": "Wo zum Henker ist der Endloot? | 7 Days to Die #32",
-   "date": null,
-   "duration_sec": 1976,
-   "views": 0,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 32,
-   "url": "https://www.youtube.com/watch?v=NzCTn4BS5yY",
-   "thumbnail": "https://i.ytimg.com/vi/NzCTn4BS5yY/hqdefault.jpg"
-  },
-  {
-   "id": "XbYcleTlwNc",
-   "title": "Wir werden zum Stinkerocker… | 7 Days to Die #16",
-   "date": null,
-   "duration_sec": 2003,
-   "views": 0,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 16,
-   "url": "https://www.youtube.com/watch?v=XbYcleTlwNc",
-   "thumbnail": "https://i.ytimg.com/vi/XbYcleTlwNc/hqdefault.jpg"
-  },
-  {
-   "id": "oK0AZsi8vnk",
-   "title": "Wir werden zum Grabräuber | Skyrim #002",
-   "date": null,
-   "duration_sec": 2825,
-   "views": 4,
-   "type": "video",
-   "series": "Skyrim",
-   "episode": 2,
-   "url": "https://www.youtube.com/watch?v=oK0AZsi8vnk",
-   "thumbnail": "https://i.ytimg.com/vi/oK0AZsi8vnk/hqdefault.jpg"
-  },
-  {
-   "id": "bd4vA_8LoXA",
-   "title": "Wir werden von Babys attackiert… | ICARUS #011",
-   "date": null,
-   "duration_sec": 2337,
-   "views": 2,
-   "type": "video",
-   "series": "ICARUS",
-   "episode": 11,
-   "url": "https://www.youtube.com/watch?v=bd4vA_8LoXA",
-   "thumbnail": "https://i.ytimg.com/vi/bd4vA_8LoXA/hqdefault.jpg"
-  },
-  {
-   "id": "AKMelPlh_zQ",
-   "title": "Wir steigen uns selbst aufs Dach, macht ja sonst keiner! | ICARUS #014",
-   "date": null,
-   "duration_sec": 1918,
-   "views": 0,
-   "type": "video",
-   "series": "ICARUS",
-   "episode": 14,
-   "url": "https://www.youtube.com/watch?v=AKMelPlh_zQ",
-   "thumbnail": "https://i.ytimg.com/vi/AKMelPlh_zQ/hqdefault.jpg"
-  },
-  {
-   "id": "0C9POACE2xE",
-   "title": "Wir sollten das Fahrrad reparieren | 7 Days to Die #07",
-   "date": null,
-   "duration_sec": 1867,
-   "views": 7,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 7,
-   "url": "https://www.youtube.com/watch?v=0C9POACE2xE",
-   "thumbnail": "https://i.ytimg.com/vi/0C9POACE2xE/hqdefault.jpg"
-  },
-  {
-   "id": "35tfpFekU-k",
-   "title": "Wir sind zu dumm zum Hasen jagen… | ICARUS #023",
-   "date": null,
-   "duration_sec": 1936,
-   "views": 1,
-   "type": "video",
-   "series": "ICARUS",
-   "episode": 23,
-   "url": "https://www.youtube.com/watch?v=35tfpFekU-k",
-   "thumbnail": "https://i.ytimg.com/vi/35tfpFekU-k/hqdefault.jpg"
-  },
-  {
-   "id": "ejkH1WiGVkE",
-   "title": "Wir mutieren zum Ziegenhirten… | Enshrouded #009",
-   "date": null,
-   "duration_sec": 2884,
-   "views": 4,
-   "type": "video",
-   "series": "Enshrouded",
-   "episode": 9,
-   "url": "https://www.youtube.com/watch?v=ejkH1WiGVkE",
-   "thumbnail": "https://i.ytimg.com/vi/ejkH1WiGVkE/hqdefault.jpg"
-  },
-  {
-   "id": "mS7XUVOjhj0",
-   "title": "Wir brauchen Carsten STAHL… | 7 Days to Die #27",
-   "date": null,
-   "duration_sec": 2563,
-   "views": 1,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 27,
-   "url": "https://www.youtube.com/watch?v=mS7XUVOjhj0",
-   "thumbnail": "https://i.ytimg.com/vi/mS7XUVOjhj0/hqdefault.jpg"
-  },
-  {
-   "id": "W9KVKDnuJhk",
-   "title": "Wir bauen den Ziegenstall um… | Enshrouded #010",
-   "date": null,
-   "duration_sec": 2915,
-   "views": 11,
-   "type": "video",
-   "series": "Enshrouded",
-   "episode": 10,
-   "url": "https://www.youtube.com/watch?v=W9KVKDnuJhk",
-   "thumbnail": "https://i.ytimg.com/vi/W9KVKDnuJhk/hqdefault.jpg"
-  },
-  {
-   "id": "5qiYNUVSFk8",
-   "title": "War doch gar nicht sooo schwer | 7 Days to Die #31",
-   "date": null,
-   "duration_sec": 2067,
-   "views": 1,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 31,
-   "url": "https://www.youtube.com/watch?v=5qiYNUVSFk8",
-   "thumbnail": "https://i.ytimg.com/vi/5qiYNUVSFk8/hqdefault.jpg"
-  },
-  {
-   "id": "NTNc5b5T8X8",
-   "title": "Upgrades + Wassertrog für Schnutzipuh… | ICARUS #010",
-   "date": null,
-   "duration_sec": 1991,
-   "views": 0,
-   "type": "video",
-   "series": "ICARUS",
-   "episode": 10,
-   "url": "https://www.youtube.com/watch?v=NTNc5b5T8X8",
-   "thumbnail": "https://i.ytimg.com/vi/NTNc5b5T8X8/hqdefault.jpg"
-  },
-  {
-   "id": "vXHg7C8R9WM",
-   "title": "Unser erster Bosskampf… | Enshrouded #003",
-   "date": null,
-   "duration_sec": 2191,
-   "views": 0,
-   "type": "video",
-   "series": "Enshrouded",
-   "episode": 3,
-   "url": "https://www.youtube.com/watch?v=vXHg7C8R9WM",
-   "thumbnail": "https://i.ytimg.com/vi/vXHg7C8R9WM/hqdefault.jpg"
-  },
-  {
-   "id": "XMDLijfGFd4",
-   "title": "Spuckender Drache spuckt grünes Zeug... │Runescape Dragonwilds #03",
-   "date": null,
-   "duration_sec": 1587,
-   "views": 0,
-   "type": "video",
-   "series": "Sonstiges",
-   "episode": null,
-   "url": "https://www.youtube.com/watch?v=XMDLijfGFd4",
-   "thumbnail": "https://i.ytimg.com/vi/XMDLijfGFd4/hqdefault.jpg"
-  },
-  {
-   "id": "EP5Udi2PkUI",
-   "title": "Night-Monkey ist zurück! | Spider-Man Remastered #006",
-   "date": null,
-   "duration_sec": 1825,
-   "views": 0,
-   "type": "video",
-   "series": "Spider-Man Remastered",
-   "episode": 6,
-   "url": "https://www.youtube.com/watch?v=EP5Udi2PkUI",
-   "thumbnail": "https://i.ytimg.com/vi/EP5Udi2PkUI/hqdefault.jpg"
-  },
-  {
    "id": "UDYs7SFYJcc",
    "title": "Nackte Hexer für die Klicks | The Witcher 3 #01",
    "date": null,
@@ -1961,210 +2225,6 @@
    "episode": 1,
    "url": "https://www.youtube.com/watch?v=UDYs7SFYJcc",
    "thumbnail": "https://i.ytimg.com/vi/UDYs7SFYJcc/hqdefault.jpg"
-  },
-  {
-   "id": "7ip9x-V1FGY",
-   "title": "Kleiner Soft\"Reset\" am Abend...Lieben wir | 7 Days to Die #08",
-   "date": null,
-   "duration_sec": 2208,
-   "views": 12,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 8,
-   "url": "https://www.youtube.com/watch?v=7ip9x-V1FGY",
-   "thumbnail": "https://i.ytimg.com/vi/7ip9x-V1FGY/hqdefault.jpg"
-  },
-  {
-   "id": "vWfM2P-Tr84",
-   "title": "Im Dunkeln is gut mit Zombies bowlen… | 7 Days to Die #19",
-   "date": null,
-   "duration_sec": 2468,
-   "views": 3,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 19,
-   "url": "https://www.youtube.com/watch?v=vWfM2P-Tr84",
-   "thumbnail": "https://i.ytimg.com/vi/vWfM2P-Tr84/hqdefault.jpg"
-  },
-  {
-   "id": "2ySmmDMaspE",
-   "title": "Groß, böse UND Haarig… | Enshrouded #015",
-   "date": null,
-   "duration_sec": 1864,
-   "views": 0,
-   "type": "video",
-   "series": "Enshrouded",
-   "episode": 15,
-   "url": "https://www.youtube.com/watch?v=2ySmmDMaspE",
-   "thumbnail": "https://i.ytimg.com/vi/2ySmmDMaspE/hqdefault.jpg"
-  },
-  {
-   "id": "XiIn1BLrFbk",
-   "title": "Greif tot, Scheune brennt auch | The Witcher 3 Best-of Teil 1",
-   "date": null,
-   "duration_sec": 451,
-   "views": 1,
-   "type": "video",
-   "series": "The Witcher 3",
-   "episode": null,
-   "url": "https://www.youtube.com/watch?v=XiIn1BLrFbk",
-   "thumbnail": "https://i.ytimg.com/vi/XiIn1BLrFbk/hqdefault.jpg"
-  },
-  {
-   "id": "CDLHSo2hcus",
-   "title": "Geralt vs. Hanna...| The Witcher 3 #11",
-   "date": null,
-   "duration_sec": 2187,
-   "views": 1,
-   "type": "video",
-   "series": "The Witcher 3",
-   "episode": 11,
-   "url": "https://www.youtube.com/watch?v=CDLHSo2hcus",
-   "thumbnail": "https://i.ytimg.com/vi/CDLHSo2hcus/hqdefault.jpg"
-  },
-  {
-   "id": "RM7cATgTXRw",
-   "title": "Geralt und der rote Baron | The Witcher 3 #05",
-   "date": null,
-   "duration_sec": 2292,
-   "views": 3,
-   "type": "video",
-   "series": "The Witcher 3",
-   "episode": 5,
-   "url": "https://www.youtube.com/watch?v=RM7cATgTXRw",
-   "thumbnail": "https://i.ytimg.com/vi/RM7cATgTXRw/hqdefault.jpg"
-  },
-  {
-   "id": "coopfGASaUY",
-   "title": "Gemeinsame Sache mit dem Feind… | Spider-Man Remastered #007",
-   "date": null,
-   "duration_sec": 1851,
-   "views": 1,
-   "type": "video",
-   "series": "Spider-Man Remastered",
-   "episode": 7,
-   "url": "https://www.youtube.com/watch?v=coopfGASaUY",
-   "thumbnail": "https://i.ytimg.com/vi/coopfGASaUY/hqdefault.jpg"
-  },
-  {
-   "id": "TPuARaVnlEQ",
-   "title": "Die rote Flamme | Kanaltrailer",
-   "date": null,
-   "duration_sec": 52,
-   "views": 8,
-   "type": "video",
-   "series": "Kanaltrailer",
-   "episode": null,
-   "url": "https://www.youtube.com/watch?v=TPuARaVnlEQ",
-   "thumbnail": "https://i.ytimg.com/vi/TPuARaVnlEQ/hqdefault.jpg"
-  },
-  {
-   "id": "vAOylItBMGQ",
-   "title": "Die Spucker im Bunker… | 7 Days to Die #26",
-   "date": null,
-   "duration_sec": 2227,
-   "views": 4,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 26,
-   "url": "https://www.youtube.com/watch?v=vAOylItBMGQ",
-   "thumbnail": "https://i.ytimg.com/vi/vAOylItBMGQ/hqdefault.jpg"
-  },
-  {
-   "id": "KNUfTX-23MA",
-   "title": "Der grüne Kobold nimmt uns das Spielzeug weg… | Spider-Man Remastered #005",
-   "date": null,
-   "duration_sec": 1924,
-   "views": 1,
-   "type": "video",
-   "series": "Spider-Man Remastered",
-   "episode": 5,
-   "url": "https://www.youtube.com/watch?v=KNUfTX-23MA",
-   "thumbnail": "https://i.ytimg.com/vi/KNUfTX-23MA/hqdefault.jpg"
-  },
-  {
-   "id": "N5QgO55_aR4",
-   "title": "Der Tag danach… | 7 Days to Die #22",
-   "date": null,
-   "duration_sec": 2048,
-   "views": 1,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 22,
-   "url": "https://www.youtube.com/watch?v=N5QgO55_aR4",
-   "thumbnail": "https://i.ytimg.com/vi/N5QgO55_aR4/hqdefault.jpg"
-  },
-  {
-   "id": "ztb0JcVGMks",
-   "title": "Der Alleskönner und die Rattenjagd... | Final Fantasy 7 Remake #03",
-   "date": null,
-   "duration_sec": 3529,
-   "views": 2,
-   "type": "video",
-   "series": "Final Fantasy 7 Remake",
-   "episode": 3,
-   "url": "https://www.youtube.com/watch?v=ztb0JcVGMks",
-   "thumbnail": "https://i.ytimg.com/vi/ztb0JcVGMks/hqdefault.jpg"
-  },
-  {
-   "id": "1MMvgzpDZ9o",
-   "title": "Der Abstieg ins Refugium… | Enshrouded #017",
-   "date": null,
-   "duration_sec": 2028,
-   "views": 1,
-   "type": "video",
-   "series": "Enshrouded",
-   "episode": 17,
-   "url": "https://www.youtube.com/watch?v=1MMvgzpDZ9o",
-   "thumbnail": "https://i.ytimg.com/vi/1MMvgzpDZ9o/hqdefault.jpg"
-  },
-  {
-   "id": "lmjPEv4XEwE",
-   "title": "Das Drachenblut naht… | Skyrim #001",
-   "date": null,
-   "duration_sec": 2366,
-   "views": 6,
-   "type": "video",
-   "series": "Skyrim",
-   "episode": 1,
-   "url": "https://www.youtube.com/watch?v=lmjPEv4XEwE",
-   "thumbnail": "https://i.ytimg.com/vi/lmjPEv4XEwE/hqdefault.jpg"
-  },
-  {
-   "id": "-jFvv7H6H0o",
-   "title": "Blutmond und schon wieder Biker | 7 Days to Die Best-of Teil 2",
-   "date": null,
-   "duration_sec": 601,
-   "views": 0,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": null,
-   "url": "https://www.youtube.com/watch?v=-jFvv7H6H0o",
-   "thumbnail": "https://i.ytimg.com/vi/-jFvv7H6H0o/hqdefault.jpg"
-  },
-  {
-   "id": "ED2OmY9-7eI",
-   "title": "Auf nach Kyneshain zum Drachenschrein... | Skyrim #005",
-   "date": null,
-   "duration_sec": 2187,
-   "views": 0,
-   "type": "video",
-   "series": "Skyrim",
-   "episode": 5,
-   "url": "https://www.youtube.com/watch?v=ED2OmY9-7eI",
-   "thumbnail": "https://i.ytimg.com/vi/ED2OmY9-7eI/hqdefault.jpg"
-  },
-  {
-   "id": "P-q3o_CFpGM",
-   "title": "4 x 4 = BRUUUMMMM! | 7 Days to Die #37",
-   "date": null,
-   "duration_sec": 2557,
-   "views": 1,
-   "type": "video",
-   "series": "7 Days to Die",
-   "episode": 37,
-   "url": "https://www.youtube.com/watch?v=P-q3o_CFpGM",
-   "thumbnail": "https://i.ytimg.com/vi/P-q3o_CFpGM/hqdefault.jpg"
   }
  ]
 }
